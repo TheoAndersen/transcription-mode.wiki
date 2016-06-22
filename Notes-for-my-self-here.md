@@ -11,3 +11,5 @@ The keymappings and functions for going a bit backwards and forwards dosent' see
 +> It would alså be great if the recording started just 3-4 seconds before, when you stopped and started the recording. Just so that you could match up the new unheard part with the last part you heard
 
 +> Could it be possible to slow down the speed and speed it up again.. controll the speed.. so that i could speed it down in some parts?
+
+Oh. and i need some continous highlighting. for what different people are saing.. right now we are only interviewing one person.. so theirs are non indented. and our questions are indented by '> '. 
